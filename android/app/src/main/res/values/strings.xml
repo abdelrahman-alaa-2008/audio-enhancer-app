@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">نقاء التلاوة</string>
+    <string name="title_activity_main">نقاء التلاوة</string>
+    <string name="package_name">com.naqaa.tilawa</string>
+    <string name="custom_url_scheme">com.naqaa.tilawa</string>
+</resources>

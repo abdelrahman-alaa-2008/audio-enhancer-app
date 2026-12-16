@@ -1,0 +1,9 @@
+{
+  "appId": "com.naqaa.tilawa",
+  "appName": "نقاء التلاوة",
+  "webDir": "www",
+  "backgroundColor": "#06110e",
+  "android": {
+    "allowMixedContent": false
+  }
+}
